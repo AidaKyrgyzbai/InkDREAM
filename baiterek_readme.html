@@ -1,0 +1,85 @@
+<div style="max-width:680px;font-family:var(--font-mono);padding:1.5rem 0;">
+
+<div style="border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;">
+
+  <div style="background:var(--color-background-secondary);padding:1rem 1.25rem;border-bottom:0.5px solid var(--color-border-tertiary);display:flex;align-items:center;gap:10px;">
+    <div style="display:flex;gap:6px;">
+      <div style="width:12px;height:12px;border-radius:50%;background:#e24b4a;"></div>
+      <div style="width:12px;height:12px;border-radius:50%;background:#ef9f27;"></div>
+      <div style="width:12px;height:12px;border-radius:50%;background:#63b35c;"></div>
+    </div>
+    <span style="font-size:12px;color:var(--color-text-secondary);margin-left:6px;">README.md</span>
+  </div>
+
+  <div style="background:var(--color-background-primary);padding:1.5rem 1.75rem;font-family:var(--font-sans);">
+
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:1.25rem;">
+      <div style="width:42px;height:42px;border-radius:var(--border-radius-md);background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);display:flex;align-items:center;justify-content:center;font-size:22px;">◆</div>
+      <div>
+        <h1 style="font-size:20px;font-weight:500;margin:0;line-height:1.2;">Байтерек Пресс</h1>
+        <p style="font-size:13px;color:var(--color-text-secondary);margin:2px 0 0;">Издательская платформа для авторов</p>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.5rem;">
+      <span style="background:var(--color-background-info);color:var(--color-text-info);font-size:11px;padding:3px 10px;border-radius:20px;font-family:var(--font-mono);">HTML · CSS · Vanilla JS</span>
+      <span style="background:var(--color-background-success);color:var(--color-text-success);font-size:11px;padding:3px 10px;border-radius:20px;font-family:var(--font-mono);">Single-file SPA</span>
+      <span style="background:var(--color-background-secondary);color:var(--color-text-secondary);font-size:11px;padding:3px 10px;border-radius:20px;font-family:var(--font-mono);">Anthropic API</span>
+      <span style="background:var(--color-background-secondary);color:var(--color-text-secondary);font-size:11px;padding:3px 10px;border-radius:20px;font-family:var(--font-mono);">₸ KZT</span>
+    </div>
+
+    <p style="font-size:15px;line-height:1.75;color:var(--color-text-primary);margin:0 0 1.5rem;border-left:2.5px solid var(--color-border-secondary);padding-left:14px;">
+      Однофайловый веб-прототип платформы самиздата: авторы настраивают книгу, получают мгновенную цену, оформляют заказ и отслеживают печать — всё без бэкенда.
+    </p>
+
+    <h2 style="font-size:14px;font-weight:500;margin:0 0 12px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.08em;">Возможности</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:1.5rem;">
+      <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 14px;">
+        <p style="font-size:12px;font-weight:500;margin:0 0 2px;">Конструктор книги</p>
+        <p style="font-size:12px;color:var(--color-text-secondary);margin:0;">Жанр, стиль, формат, бумага, тираж — цена пересчитывается на лету</p>
+      </div>
+      <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 14px;">
+        <p style="font-size:12px;font-weight:500;margin:0 0 2px;">ИИ-генератор названий</p>
+        <p style="font-size:12px;color:var(--color-text-secondary);margin:0;">Claude API генерирует 5 вариантов по выбранному жанру</p>
+      </div>
+      <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 14px;">
+        <p style="font-size:12px;font-weight:500;margin:0 0 2px;">Каталог и корзина</p>
+        <p style="font-size:12px;color:var(--color-text-secondary);margin:0;">Фильтрация по стилю, 3D-превью обложки, промокоды</p>
+      </div>
+      <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 14px;">
+        <p style="font-size:12px;font-weight:500;margin:0 0 2px;">Профиль и бонусы</p>
+        <p style="font-size:12px;color:var(--color-text-secondary);margin:0;">Программа лояльности, история заказов, трекер статуса</p>
+      </div>
+    </div>
+
+    <h2 style="font-size:14px;font-weight:500;margin:0 0 10px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.08em;">Структура</h2>
+    <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:12px 14px;margin-bottom:1.5rem;font-family:var(--font-mono);font-size:12px;line-height:1.9;">
+      <div style="color:var(--color-text-secondary);"># один файл, ~3 000 строк</div>
+      <div><span style="color:var(--color-text-info);">baiterek-luxury.html</span></div>
+      <div style="padding-left:16px;color:var(--color-text-secondary);">├── &lt;style&gt;   — CSS-переменные, темы, компоненты</div>
+      <div style="padding-left:16px;color:var(--color-text-secondary);">├── &lt;body&gt;    — SPA: 5 страниц (showPage)</div>
+      <div style="padding-left:16px;color:var(--color-text-secondary);">└── &lt;script&gt;  — state, рендер, Anthropic fetch</div>
+    </div>
+
+    <h2 style="font-size:14px;font-weight:500;margin:0 0 10px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.08em;">Быстрый старт</h2>
+    <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:12px 14px;margin-bottom:1.5rem;font-family:var(--font-mono);font-size:12px;line-height:2;">
+      <div><span style="color:var(--color-text-secondary);"># 1. Открыть файл в браузере — бэкенд не нужен</span></div>
+      <div>open baiterek-luxury.html</div>
+      <div style="margin-top:4px;"><span style="color:var(--color-text-secondary);"># 2. ИИ-функция требует API-ключ Anthropic</span></div>
+      <div><span style="color:var(--color-text-warning);">ANTHROPIC_API_KEY</span>=sk-... <span style="color:var(--color-text-secondary);"># вставить в fetch-вызов</span></div>
+    </div>
+
+    <h2 style="font-size:14px;font-weight:500;margin:0 0 10px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.08em;">Ключевые промокоды (демо)</h2>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1.5rem;">
+      <code style="background:var(--color-background-secondary);padding:4px 10px;border-radius:var(--border-radius-md);font-size:12px;">BAITEREK10 — скидка 10%</code>
+      <code style="background:var(--color-background-secondary);padding:4px 10px;border-radius:var(--border-radius-md);font-size:12px;">AUTHOR20 — скидка 20%</code>
+    </div>
+
+    <div style="border-top:0.5px solid var(--color-border-tertiary);padding-top:1rem;display:flex;justify-content:space-between;align-items:center;">
+      <span style="font-size:12px;color:var(--color-text-secondary);">Прототип · Валюта: ₸ KZT · Язык: русский</span>
+      <span style="font-size:11px;color:var(--color-text-secondary);font-family:var(--font-mono);">MIT</span>
+    </div>
+
+  </div>
+</div>
+</div>
